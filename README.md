@@ -23,6 +23,6 @@ Beyond writing code, I strongly believe in accessible tech education and love vo
 
 **1st year - 2nd semester**
 * **Linguagens Script:** [Project](https://github.com/beatrizbaptista006/Four-in-a-row-in-React)
-* **[Fundamentos da Computação Gráfica:** [Project](https://github.com/beatrizbaptista006/3d-in-animation-Blender)** 
+* **[Fundamentos da Computação Gráfica:** [Project](https://github.com/beatrizbaptista006/3d-in-animation-Blender)
 
 
