@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there! 👋 I'm Beatriz Baptista
 
-<!--
-**beatrizbaptista006/beatrizbaptista006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 19-year-old **Informatics Engineering** student from Abrantes (Santarém), currently in my 3rd year at the Instituto Superior de Engenharia de Coimbra (ISEC), where I specialize in **Information Systems**.
 
-Here are some ideas to get you started:
+I am passionate about software and database architecture, database administration and artificial intelligence (AI).
+Beyond writing code, I strongly believe in accessible tech education and love volunteering to teach core programming logic to children. I'm always eager to learn new technologies, attend industry events, and tackle challenging problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Loadout
+
+**Programming Languages**
+`Java` • `Python` • `C++` • `C` • `SQL` • `JavaScript` • `MATLAB` • `Assembly 8086` • `Dart`
+
+**Databases & Administration**
+`Oracle SQL` • `SQL Server` • `MongoDB` • `PostgreSQL`
+
+**Frameworks & Libraries**
+`React` • `Flutter` • `Node.js`
+
+**Tools & Development Environment**
+`Git` • `Linux` • `VS Code` • `IntelliJ IDEA` • `Maven`
+
