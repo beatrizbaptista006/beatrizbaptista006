@@ -19,3 +19,9 @@ Beyond writing code, I strongly believe in accessible tech education and love vo
 **Tools & Development Environment**
 `Git` • `Linux` • `VS Code` • `IntelliJ IDEA` • `Maven`
 
+### 🎓 Academic Projects (ISEC)
+
+**1st year - 2nd semester**
+* **Linguagens Script:** [Project](https://github.com/beatrizbaptista006/Four-in-a-row-in-React) 
+
+
